@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Destinations</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <a href="index.html">Home</a>
+    <a href="booking.html">Booking</a>
+    <a href="history.html">History</a>
+  </div>
+</nav>
+
+<div class="container">
+  <h1>Destinations</h1>
+
+  <input
+    type="text"
+    id="search"
+    placeholder="Search destination..."
+    onkeyup="searchDestinations()"
+  >
+
+  <!-- INDIA -->
+  <h2>🇮🇳 India</h2>
+  <div class="grid" id="destinationList">
+    <div class="card" onclick="goToBooking('Goa')">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+      <p>Goa</p>
+    </div>
+
+    <div class="card" onclick="goToBooking('Manali')">
+      <img src="https://images.unsplash.com/photo-1591017403286-fd8493524e1e">
+      <p>Manali</p>
+    </div>
+
+    <div class="card" onclick="goToBooking('Jaipur')">
+      <img src="https://images.unsplash.com/photo-1587502536263-9298d8f8b4f6">
+      <p>Jaipur</p>
+    </div>
+  </div>
+
+  <!-- EUROPE -->
+  <h2>🇪🇺 Europe</h2>
+  <div class="grid">
+    <div class="card" onclick="goToBooking('Paris')">
+      <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34">
+      <p>Paris</p>
+    </div>
+
+    <div class="card" onclick="goToBooking('Rome')">
+      <img src="https://images.unsplash.com/photo-1526481280691-3d3f2e4c1c68">
+      <p>Rome</p>
+    </div>
+  </div>
+
+  <!-- ISLANDS -->
+  <h2>🏝️ Islands</h2>
+  <div class="grid">
+    <div class="card" onclick="goToBooking('Maldives')">
+      <img src="https://images.unsplash.com/photo-1501117716987-c8e1ecb210b0">
+      <p>Maldives</p>
+    </div>
+
+    <div class="card" onclick="goToBooking('Bali')">
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb">
+      <p>Bali</p>
+    </div>
+  </div>
+
+  <!-- USA -->
+  <h2>🇺🇸 USA</h2>
+  <div class="grid">
+    <div class="card" onclick="goToBooking('New York')">
+      <img src="https://images.unsplash.com/photo-1549921296-3fd62c2d8f5c">
+      <p>New York</p>
+    </div>
+
+    <div class="card" onclick="goToBooking('Los Angeles')">
+      <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29">
+      <p>Los Angeles</p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

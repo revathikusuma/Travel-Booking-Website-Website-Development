@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <a href="index.html">Home</a>
+    <a href="history.html">History</a>
+  </div>
+</nav>
+
+<div class="container">
+  <h1>Book Your Trip</h1>
+
+  <form id="bookingForm">
+    <label>Name</label>
+    <input type="text" id="name" required>
+
+    <label>Destination</label>
+    <select id="destination">
+  <option>Goa</option>
+  <option>Manali</option>
+  <option>Jaipur</option>
+  <option>Paris</option>
+  <option>Rome</option>
+  <option>Maldives</option>
+  <option>Bali</option>
+  <option>New York</option>
+  <option>Los Angeles</option>
+</select>
+
+
+    <label>Number of Days</label>
+    <input type="number" id="days" min="1" required>
+
+    <!-- LIVE PRICE -->
+    <p id="livePrice">Total Price: ₹0</p>
+
+    <button type="submit">Confirm Booking</button>
+  </form>
+
+  <!-- BOOKING CONFIRMATION -->
+  <div id="confirmation" style="display:none;">
+    <h2>✅ Booking Completed</h2>
+    <p id="summary"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
